@@ -207,7 +207,7 @@ export function createRenderer(canvas) {
       const bx = x + 12 + (i % 3) * 164; const by = y + 44 + Math.floor(i / 3) * 20;
       const here = i === state.regionIndex;
       ctx.fillStyle = here ? PALETTE.gold : i < state.regionIndex ? PALETTE.good : PALETTE.dim;
-      ctx.fillText(`${here ? '@' : i + 1} ${spec.name.slice(0, 15)}`, bx, by);
+      ctx.fillText(`${here ? '@' : i + 1} ${spec.name.slice(0, 14)}${i === 8 ? ' Ω' : ''}`, bx, by);
     });
     y += 102;
     ctx.font = '13px monospace'; ctx.fillStyle = PALETTE.dim;
